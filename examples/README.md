@@ -1,29 +1,22 @@
 # Examples
 
-The "HubSpot Marketing Forms Connector" provides practical examples illustrating usage in various scenarios. Explore these examples, covering use cases like user registration, data management, and metadata tracking.
+The `hubspot.marketing.forms` connector provides practical examples illustrating usage in various scenarios. Explore these [examples](https://github.com/ballerina-platform/module-ballerinax-hubspot.marketing.forms/tree/main/examples), covering use cases like sign-up form management, campaign form automation, and contact form handling.
 
-1. [Contact Us Form Integration](https://github.com/ballerina-platform/module-ballerinax-hubspot.marketing.forms/tree/main/examples/contact-us-form) - Build dynamic 'Contact Us' forms to handle customer inquiries efficiently, enabling seamless communication and accurate data collection.
+1. [Sign-up form](https://github.com/ballerina-platform/module-ballerinax-hubspot.marketing.forms/tree/main/examples/sign-up-form) - Create and manage sign-up forms to capture user registrations and lead information.
 
-2. [Sign Up Form Integration](https://github.com/ballerina-platform/module-ballerinax-hubspot.marketing.forms/tree/main/examples/sign-up-form) - Create, update, and manage user registration forms with customizable fields such as name, email, and consent checkboxes to streamline user onboarding.
+2. [Campaign form management](https://github.com/ballerina-platform/module-ballerinax-hubspot.marketing.forms/tree/main/examples/campaign-form-management) - Automate the creation and management of marketing campaign forms for lead generation.
 
-
+3. [Contact us form](https://github.com/ballerina-platform/module-ballerinax-hubspot.marketing.forms/tree/main/examples/contact-us-form) - Implement contact forms to collect customer inquiries and support requests.
 
 ## Prerequisites
 
-### 1. Setup Hubspot account
+1. Generate HubSpot credentials to authenticate the connector as described in the [Setup guide](https://central.ballerina.io/ballerinax/hubspot.marketing.forms/latest#setup-guide).
 
-Refer to the "Setup guide" in "README.md" file to set up your hubspot
-account, if you do not have one.
+2. For each example, create a `Config.toml` file the related configuration. Here's an example of how your `Config.toml` file should look:
 
-### 2. Configuration
-
-Update your HubSpot account related configurations in the "Config.toml" file in the example root directory:
-
-```toml
-clientId = ''
-clientSecret = ''
-refreshToken = ''
-```
+    ```toml
+    token = "<Access Token>"
+    ```
 
 ## Running an Example
 
@@ -39,22 +32,4 @@ Execute the following commands to build an example from the source:
 
     ```bash
     bal run
-    ```
-
-## Building the Examples with the Local Module
-
-**Warning**: Due to the absence of support for reading local repositories for single Ballerina files, the Bala of the module is manually written to the central repository as a workaround. Consequently, the bash script may modify your local Ballerina repositories.
-
-Execute the following commands to build all the examples against the changes you have made to the module locally:
-
-* To build all the examples:
-
-    ```bash
-    ./build.sh build
-    ```
-
-* To run all the examples:
-
-    ```bash
-    ./build.sh run
     ```
